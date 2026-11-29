@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Mayank Bodwal">
+  <meta name="description" content="Wanderlust Travel Agency — Discover breathtaking destinations, curated tour packages, and unforgettable travel experiences around the globe.">
+  <title>Wanderlust | Travel Agency</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Skip Navigation Link (Accessibility) -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ========== HEADER / NAVIGATION ========== -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="#home" class="logo" aria-label="Wanderlust Home">
+        <img src="images/logo.svg" alt="Wanderlust Logo" class="logo-img">
+        <span class="logo-text">Wanderlust</span>
+      </a>
+
+      <!-- Checkbox hack for mobile menu (pure CSS, no JS) -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu">
+      <label for="menu-toggle" class="hamburger" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#tours">Tours</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ========== HERO / BANNER SECTION ========== -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">Explore the World <br>with <span class="highlight">Wanderlust</span></h1>
+      <p class="hero-subtitle">Discover breathtaking destinations, curated tour packages, and unforgettable travel experiences crafted just for you.</p>
+      <a href="#tours" class="cta-btn">Explore Tours</a>
+    </div>
+  </section>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main id="main-content">
+
+    <!-- ===== POPULAR DESTINATIONS ===== -->
+    <section id="destinations" class="section destinations-section">
+      <div class="container">
+        <h2 class="section-title">Popular Destinations</h2>
+        <p class="section-subtitle">Handpicked locations loved by travelers worldwide</p>
+
+        <div class="destinations-grid">
+          <!-- Card 1 -->
+          <article class="destination-card">
+            <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&h=400&fit=crop');">
+              <span class="card-badge">Trending</span>
+            </div>
+            <div class="card-body">
+              <h3>Bali, Indonesia</h3>
+              <p>Tropical paradise with ancient temples, lush rice terraces, and stunning beaches.</p>
+              <span class="card-price">From ₹54,999</span>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="destination-card">
+            <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&h=400&fit=crop');">
+              <span class="card-badge">Popular</span>
+            </div>
+            <div class="card-body">
+              <h3>Paris, France</h3>
+              <p>The City of Light — iconic landmarks, world-class cuisine, and timeless romance.</p>
+              <span class="card-price">From ₹89,999</span>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="destination-card">
+            <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=600&h=400&fit=crop');">
+              <span class="card-badge">Must Visit</span>
+            </div>
+            <div class="card-body">
+              <h3>Santorini, Greece</h3>
+              <p>White-washed villages, crystal-blue waters, and mesmerizing Aegean sunsets.</p>
+              <span class="card-price">From ₹79,999</span>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="destination-card">
+            <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&h=400&fit=crop');">
+              <span class="card-badge">New</span>
+            </div>
+            <div class="card-body">
+              <h3>Tokyo, Japan</h3>
+              <p>A perfect blend of ultra-modern technology, traditional temples, and vibrant street life.</p>
+              <span class="card-price">From ₹74,999</span>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="destination-card">
+            <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600&h=400&fit=crop');">
+              <span class="card-badge">Luxury</span>
+            </div>
+            <div class="card-body">
+              <h3>Maldives</h3>
+              <p>Overwater villas, pristine coral reefs, and endless turquoise waters.</p>
+              <span class="card-price">From ₹1,29,999</span>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="destination-card">
+            <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=600&h=400&fit=crop');">
+              <span class="card-badge">Adventure</span>
+            </div>
+            <div class="card-body">
+              <h3>Swiss Alps, Switzerland</h3>
+              <p>Snow-capped peaks, scenic train rides, and charming alpine villages.</p>
+              <span class="card-price">From ₹1,19,999</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TOUR PACKAGES ===== -->
+    <section id="tours" class="section tours-section">
+      <div class="container">
+        <h2 class="section-title">Tour Packages</h2>
+        <p class="section-subtitle">Curated experiences for every kind of traveler</p>
+
+        <div class="tours-layout">
+          <!-- Filter Sidebar (visual only, no JS) -->
+          <aside class="filter-sidebar">
+            <h3 class="filter-heading">Filter Tours</h3>
+
+            <div class="filter-group">
+              <h4>Destination</h4>
+              <label><input type="checkbox" checked> Bali</label>
+              <label><input type="checkbox" checked> Europe</label>
+              <label><input type="checkbox" checked> Japan</label>
+              <label><input type="checkbox" checked> Maldives</label>
+              <label><input type="checkbox" checked> Switzerland</label>
+              <label><input type="checkbox" checked> Greece</label>
+            </div>
+
+            <div class="filter-group">
+              <h4>Duration</h4>
+              <label><input type="checkbox" checked> 3–5 Days</label>
+              <label><input type="checkbox" checked> 6–10 Days</label>
+              <label><input type="checkbox" checked> 11–15 Days</label>
+            </div>
+
+            <div class="filter-group">
+              <h4>Budget</h4>
+              <label><input type="checkbox" checked> Under ₹60,000</label>
+              <label><input type="checkbox" checked> ₹60,000 – ₹1,50,000</label>
+              <label><input type="checkbox" checked> Above ₹1,50,000</label>
+            </div>
+          </aside>
+
+          <!-- Tour Cards Grid -->
+          <div class="tours-grid">
+            <!-- Tour 1 -->
+            <article class="tour-card">
+              <div class="tour-image" style="background-image: url('https://images.unsplash.com/photo-1573790387438-4da905039392?w=600&h=350&fit=crop');"></div>
+              <div class="tour-body">
+                <span class="tour-duration">7 Days / 6 Nights</span>
+                <h3>Bali Beach Retreat</h3>
+                <p>Explore sacred temples, surf world-class waves, and unwind at luxury beach resorts.</p>
+                <div class="tour-footer">
+                  <span class="tour-price">₹54,999 <small>/person</small></span>
+                  <a href="#contact" class="tour-btn">Book Now</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Tour 2 -->
+            <article class="tour-card">
+              <div class="tour-image" style="background-image: url('https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=600&h=350&fit=crop');"></div>
+              <div class="tour-body">
+                <span class="tour-duration">14 Days / 13 Nights</span>
+                <h3>European Highlights</h3>
+                <p>Paris, Rome, Barcelona & more — the ultimate multi-city European adventure.</p>
+                <div class="tour-footer">
+                  <span class="tour-price">₹2,89,999 <small>/person</small></span>
+                  <a href="#contact" class="tour-btn">Book Now</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Tour 3 -->
+            <article class="tour-card">
+              <div class="tour-image" style="background-image: url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600&h=350&fit=crop');"></div>
+              <div class="tour-body">
+                <span class="tour-duration">10 Days / 9 Nights</span>
+                <h3>Japanese Culture Tour</h3>
+                <p>Tokyo, Kyoto, Osaka — experience cherry blossoms, shrines, and ramen streets.</p>
+                <div class="tour-footer">
+                  <span class="tour-price">₹2,29,999 <small>/person</small></span>
+                  <a href="#contact" class="tour-btn">Book Now</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Tour 4 -->
+            <article class="tour-card">
+              <div class="tour-image" style="background-image: url('https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=600&h=350&fit=crop');"></div>
+              <div class="tour-body">
+                <span class="tour-duration">5 Days / 4 Nights</span>
+                <h3>Maldives Luxury Escape</h3>
+                <p>Private overwater villa, snorkeling, dolphin cruises, and spa treatments.</p>
+                <div class="tour-footer">
+                  <span class="tour-price">₹1,79,999 <small>/person</small></span>
+                  <a href="#contact" class="tour-btn">Book Now</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Tour 5 -->
+            <article class="tour-card">
+              <div class="tour-image" style="background-image: url('https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?w=600&h=350&fit=crop');"></div>
+              <div class="tour-body">
+                <span class="tour-duration">8 Days / 7 Nights</span>
+                <h3>Swiss Adventure</h3>
+                <p>Jungfrau, Interlaken, Lucerne — skiing, paragliding, and scenic train rides.</p>
+                <div class="tour-footer">
+                  <span class="tour-price">₹2,49,999 <small>/person</small></span>
+                  <a href="#contact" class="tour-btn">Book Now</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Tour 6 -->
+            <article class="tour-card">
+              <div class="tour-image" style="background-image: url('https://images.unsplash.com/photo-1533105079780-92b9be482077?w=600&h=350&fit=crop');"></div>
+              <div class="tour-body">
+                <span class="tour-duration">12 Days / 11 Nights</span>
+                <h3>Greek Island Hopping</h3>
+                <p>Santorini, Mykonos, Crete — sail the Aegean with sunset dining and cliff-top villages.</p>
+                <div class="tour-footer">
+                  <span class="tour-price">₹2,64,999 <small>/person</small></span>
+                  <a href="#contact" class="tour-btn">Book Now</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHY CHOOSE US ===== -->
+    <section id="why-us" class="section why-section">
+      <div class="container">
+        <h2 class="section-title">Why Choose Wanderlust?</h2>
+        <p class="section-subtitle">Thousands of travelers trust us — here's why</p>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">
+              <!-- SVG: Globe / Expert Guides -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+            </div>
+            <h3>Expert Local Guides</h3>
+            <p>Our certified, multilingual guides bring every destination to life with insider knowledge and stories you won't find in any guidebook.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <!-- SVG: Shield / Best Price -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3>Best Price Guarantee</h3>
+            <p>Found a lower price elsewhere? We'll match it and give you an additional 10% off. Travel smart without compromising on quality.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <!-- SVG: Headphones / 24-7 Support -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+            </div>
+            <h3>24/7 Travel Support</h3>
+            <p>From booking to boarding and beyond — our dedicated support team is available round the clock, in any time zone.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <!-- SVG: Sliders / Customizable -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="4" y1="21" y2="14"/><line x1="4" x2="4" y1="10" y2="3"/><line x1="12" x2="12" y1="21" y2="12"/><line x1="12" x2="12" y1="8" y2="3"/><line x1="20" x2="20" y1="21" y2="16"/><line x1="20" x2="20" y1="12" y2="3"/><line x1="2" x2="6" y1="14" y2="14"/><line x1="10" x2="14" y1="8" y2="8"/><line x1="18" x2="22" y1="16" y2="16"/></svg>
+            </div>
+            <h3>Fully Customizable Trips</h3>
+            <p>No cookie-cutter itineraries here. Tailor every detail — destinations, hotels, activities, meals — to match your dream vacation.</p>
+          </article>
+        </div>
+
+        <!-- Stats Bar -->
+        <div class="stats-bar">
+          <div class="stat">
+            <span class="stat-number">12,000+</span>
+            <span class="stat-label">Happy Travelers</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">150+</span>
+            <span class="stat-label">Destinations</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">98%</span>
+            <span class="stat-label">Satisfaction Rate</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">24/7</span>
+            <span class="stat-label">Support Available</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SAMPLE ITINERARY ===== -->
+    <section id="itinerary" class="section itinerary-section">
+      <div class="container">
+        <h2 class="section-title">Sample Itinerary</h2>
+        <p class="section-subtitle">A sneak peek into our Bali Beach Retreat</p>
+
+        <div class="itinerary-timeline">
+          <article class="itinerary-step">
+            <div class="step-marker">1</div>
+            <div class="step-content">
+              <h3>Day 1 — Arrival &amp; Welcome Dinner</h3>
+              <p>Airport pickup, check in to your beachside resort, and enjoy a traditional Balinese welcome dinner under the stars.</p>
+            </div>
+          </article>
+
+          <article class="itinerary-step">
+            <div class="step-marker">2</div>
+            <div class="step-content">
+              <h3>Day 2 — Sacred Temple Tour</h3>
+              <p>Visit the iconic Tanah Lot sea temple, Tirta Empul holy spring, and the ancient Uluwatu cliff temple at sunset.</p>
+            </div>
+          </article>
+
+          <article class="itinerary-step">
+            <div class="step-marker">3</div>
+            <div class="step-content">
+              <h3>Day 3 — Rice Terraces &amp; Waterfalls</h3>
+              <p>Trek through the stunning Tegallalang rice terraces, swim at Tegenungan waterfall, and enjoy a farm-to-table lunch.</p>
+            </div>
+          </article>
+
+          <article class="itinerary-step">
+            <div class="step-marker">4</div>
+            <div class="step-content">
+              <h3>Day 4–5 — Beach &amp; Water Sports</h3>
+              <p>Surfing at Kuta, snorkeling in Nusa Penida, jet-skiing, and an evening beach barbecue with live music.</p>
+            </div>
+          </article>
+
+          <article class="itinerary-step">
+            <div class="step-marker">5</div>
+            <div class="step-content">
+              <h3>Day 6 — Cultural Immersion</h3>
+              <p>Balinese cooking class, traditional dance performance, local market shopping, and a sunset yoga session.</p>
+            </div>
+          </article>
+
+          <article class="itinerary-step">
+            <div class="step-marker">6</div>
+            <div class="step-content">
+              <h3>Day 7 — Farewell &amp; Departure</h3>
+              <p>Enjoy a leisurely breakfast, last-minute shopping at Seminyak, and airport transfer with fond memories.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CUSTOMER REVIEWS ===== -->
+    <section id="reviews" class="section reviews-section">
+      <div class="container">
+        <h2 class="section-title">What Our Travelers Say</h2>
+        <p class="section-subtitle">Real stories from real adventurers</p>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              <p>"The Bali trip was absolutely magical! Every detail was perfectly planned — from the temple tours to the beach parties. Wanderlust made our honeymoon unforgettable."</p>
+            </blockquote>
+            <div class="review-author">
+              <div class="author-avatar" aria-hidden="true">PS</div>
+              <div>
+                <strong>Priya Sharma</strong>
+                <span>Bali Beach Retreat</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              <p>"14 days across Europe and not a single hiccup. The local guides were phenomenal and the hotels were top-notch. Already planning my next trip with Wanderlust!"</p>
+            </blockquote>
+            <div class="review-author">
+              <div class="author-avatar" aria-hidden="true">RV</div>
+              <div>
+                <strong>Rahul Verma</strong>
+                <span>European Highlights</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="4.5 out of 5 stars">★★★★☆</div>
+            <blockquote>
+              <p>"The Japan tour exceeded all expectations. Cherry blossoms in Kyoto, street food in Osaka, and the energy of Tokyo — Wanderlust curated the perfect itinerary."</p>
+            </blockquote>
+            <div class="review-author">
+              <div class="author-avatar" aria-hidden="true">AG</div>
+              <div>
+                <strong>Ananya Gupta</strong>
+                <span>Japanese Culture Tour</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT / INQUIRY FORM ===== -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <h2 class="section-title">Plan Your Dream Trip</h2>
+        <p class="section-subtitle">Fill out the form below and our travel experts will get back to you within 24 hours</p>
+
+        <div class="contact-wrapper">
+          <!-- Contact Info -->
+          <div class="contact-info">
+            <div class="info-item">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <strong>Our Office</strong>
+                <p>K.R. Mangalam University<br>Sohna Road, Gurugram, Haryana</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <div>
+                <strong>Call Us</strong>
+                <p>+91 88513 02103</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <div>
+                <strong>Email Us</strong>
+                <p>mayankbodwal03@gmail.com</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Inquiry Form -->
+          <form class="inquiry-form" action="#" method="post" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="full-name">Full Name <span class="required">*</span></label>
+                <input type="text" id="full-name" name="full-name" placeholder="e.g. Mayank Bodwal" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address <span class="required">*</span></label>
+                <input type="email" id="email" name="email" placeholder="e.g. hello@example.com" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number <span class="required">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="e.g. +91 98765 43210" required>
+              </div>
+              <div class="form-group">
+                <label for="destination">Preferred Destination <span class="required">*</span></label>
+                <select id="destination" name="destination" required>
+                  <option value="" disabled selected>Select a destination</option>
+                  <option value="bali">Bali, Indonesia</option>
+                  <option value="paris">Paris, France</option>
+                  <option value="santorini">Santorini, Greece</option>
+                  <option value="tokyo">Tokyo, Japan</option>
+                  <option value="maldives">Maldives</option>
+                  <option value="switzerland">Swiss Alps, Switzerland</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="travel-date">Travel Date <span class="required">*</span></label>
+                <input type="date" id="travel-date" name="travel-date" required>
+              </div>
+              <div class="form-group">
+                <label for="travelers">Number of Travelers</label>
+                <select id="travelers" name="travelers">
+                  <option value="1">1 Traveler</option>
+                  <option value="2" selected>2 Travelers</option>
+                  <option value="3">3 Travelers</option>
+                  <option value="4">4 Travelers</option>
+                  <option value="5+">5+ Travelers</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group full-width">
+              <label for="message">Special Requests / Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your dream trip — dietary needs, accessibility requirements, special occasions..."></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Send Inquiry</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <!-- Footer - Brand -->
+      <div class="footer-brand">
+        <h3>Wanderlust</h3>
+        <p>Your gateway to dream destinations. We craft unforgettable travel experiences that create memories lasting a lifetime.</p>
+      </div>
+
+      <!-- Footer - Quick Links -->
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#tours">Tour Packages</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Footer - Contact -->
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>K.R. Mangalam University<br>Sohna Road, Gurugram, Haryana</p>
+        <p>+91 88513 02103</p>
+        <p>mayankbodwal03@gmail.com</p>
+      </div>
+
+      <!-- Footer - Social -->
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <!-- Instagram -->
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </a>
+          <!-- X (Twitter) -->
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Follow us on X">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+          </a>
+          <!-- Facebook -->
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <!-- YouTube -->
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="Watch us on YouTube">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17z"/><path d="m10 15 5-3-5-3z"/></svg>
+          </a>
+          <!-- LinkedIn -->
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="Connect on LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <p>&copy; 2026 Wanderlust Travel Agency. Designed &amp; Developed by <strong>Mayank Bodwal</strong>. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <a href="#home" class="back-to-top" aria-label="Back to top">&#8679;</a>
+
+</body>
+</html>

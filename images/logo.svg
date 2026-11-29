@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <!-- Background circle -->
+  <circle cx="60" cy="60" r="56" fill="#0F766E"/>
+  <!-- Globe lines -->
+  <circle cx="60" cy="60" r="32" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.9"/>
+  <ellipse cx="60" cy="60" rx="14" ry="32" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.7"/>
+  <line x1="28" y1="60" x2="92" y2="60" stroke="#ffffff" stroke-width="2" opacity="0.7"/>
+  <ellipse cx="60" cy="48" rx="30" ry="8" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.5"/>
+  <ellipse cx="60" cy="72" rx="30" ry="8" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.5"/>
+  <!-- Pin marker -->
+  <path d="M72 30 C72 22, 82 22, 82 30 C82 36, 77 42, 77 42 C77 42, 72 36, 72 30Z" fill="#F97316" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="77" cy="30" r="2.5" fill="#ffffff"/>
+</svg>
