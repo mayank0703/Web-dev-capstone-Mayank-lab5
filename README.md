@@ -119,7 +119,6 @@ capstone-Mayank-lab5/
 
 **Mayank Bodwal**
 - 📧 Email: mayankbodwal03@gmail.com
-- 📱 Phone: +91 88513 02103
 - 🐙 GitHub: [@mayank0703](https://github.com/mayank0703)
 
 ---
