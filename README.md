@@ -1,4 +1,4 @@
-# 🌍 Wanderlust — Travel Agency Website
+# 🌍 Miles & Memories — Travel Agency Website
 
 > A fully responsive, accessible travel agency landing page built with **HTML5** and **CSS3** only — using **CSS Grid**, **Flexbox**, CSS custom properties, and smooth animations.
 
@@ -32,7 +32,7 @@ capstone-Mayank-lab5/
 ├── index.html              # Main HTML page (semantic HTML5)
 ├── style.css               # Complete stylesheet (CSS3)
 ├── images/
-│   └── logo.svg            # SVG logo for Wanderlust brand
+│   └── logo.svg            # SVG logo for Miles & Memories brand
 ├── screenshot-desktop.png  # Desktop screenshot (optional)
 ├── screenshot-mobile.png   # Mobile screenshot (optional)
 └── README.md               # This file

@@ -1,5 +1,5 @@
 /* ============================================================
-   WANDERLUST TRAVEL AGENCY — style.css
+   MILES & MEMORIES TRAVEL AGENCY — style.css
    Author : Mayank Bodwal
    Tech   : Pure CSS3 (Flexbox + CSS Grid, no JavaScript)
    ============================================================ */
@@ -1053,6 +1053,11 @@ ul {
 @media (max-width: 480px) {
   :root {
     --section-py: 2.75rem;
+  }
+
+  .logo-text {
+    font-size: 1.25rem;
+    white-space: nowrap;
   }
 
   .hero-title {
